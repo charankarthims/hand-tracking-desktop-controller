@@ -128,6 +128,17 @@ python main.py
 **Charan Karthi**
 
 GitHub: [@charankarthims](https://github.com/charankarthims)
+---
+
+## Application Preview
+
+### System Tray Controls
+
+![System Tray Controls](system-tray.png)
+
+### Windows Volume Control
+
+![Windows Volume Control](volume-control.png)
 
 ---
 
