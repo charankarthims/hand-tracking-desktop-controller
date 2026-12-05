@@ -22,6 +22,11 @@ The application detects either the left or right hand and uses the distance betw
 - Windows volume indicator integration
 - System tray controls for pausing, resuming, and exiting
 - Automatic camera pausing when Windows Energy Saver is active
+- ## Application Preview
+
+### System Tray Controls
+
+![System Tray Controls](system-tray.png)
 
 ## Gesture Controls
 
