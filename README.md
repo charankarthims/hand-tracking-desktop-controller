@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="project-banner.png" width="100%" alt="Hand Tracking Desktop Controller">
+</p>
+
 # Hand Tracking Desktop Volume Controller
 
 A gesture-based desktop volume controller built with Python, OpenCV, and MediaPipe. It allows users to adjust Windows system volume using real-time hand gestures captured through a webcam.
